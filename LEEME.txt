@@ -1,0 +1,23 @@
+MANUEL PEÑA ROSABAL - PORTAL CENTRAL
+=====================================
+
+Archivos:
+- index.html: contenido de la página
+- styles.css: diseño adaptable a móviles y computadoras
+- script.js: menú móvil y año automático
+
+Vista previa:
+Abre index.html con tu navegador para ver la página en tu computadora.
+
+Publicación:
+Este paquete es una primera versión estática. Para publicarlo en Render:
+1. Crea un repositorio nuevo en GitHub.
+2. Sube los tres archivos a la raíz del repositorio.
+3. En Render crea un servicio Static Site conectado a ese repositorio.
+4. Build Command: déjalo vacío.
+5. Publish Directory: .
+6. Pulsa Create Static Site.
+
+Importante:
+Las tarjetas de Radio y YouTube aparecen como "En desarrollo" porque aún no hemos conectado una emisora ni confirmado el enlace público del canal.
+Los enlaces de Puente Laboral Guyana y Plataforma Musical ya están configurados.
